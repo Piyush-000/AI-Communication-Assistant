@@ -1,0 +1,9 @@
+streamlit==1.36.0
+pandas==2.2.2
+scikit-learn==1.5.1
+python-dotenv==1.0.1
+openai>=1.30.0
+plotly==5.22.0
+schedule==1.2.1
+beautifulsoup4==4.12.3
+imapclient==2.3.1
